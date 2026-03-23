@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahesh Babu - Superstar</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Navbar */
+nav {
+  background: #111;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #f39c12;
+}
+
+/* Header */
+header {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('./ssmb9newlook.jpg-1024x768.webp') center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+/* Main */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+section {
+  background: white;
+  margin-bottom: 30px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 2px solid #f39c12;
+  padding-bottom: 5px;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#movies">Movies</a></li>
+    <li><a href="#awards">Awards</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="login.html">Logout</a></li>
+  </ul>
+</nav>
+
+<!-- Header -->
+<header>
+  <h1>Mahesh Babu</h1>
+  <p>Superstar of Telugu Cinema</p>
+</header>
+
+<!-- Main Content -->
+<main>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Mahesh Babu is one of the most popular and influential actors in Telugu cinema.
+    Known for his stylish screen presence and powerful performances, he has built a massive fan base.
+  </p>
+</section>
+
+<section id="movies">
+  <h2>Blockbuster Movies</h2>
+  <p>
+    Some of his biggest hits include Pokiri, Dookudu, Srimanthudu, Maharshi, and Sarkaru Vaari Paata.
+    His movies are known for action, emotion, and strong social messages.
+  </p>
+</section>
+
+<section id="awards">
+  <h2>Awards</h2>
+  <p>
+    Mahesh Babu has won multiple Filmfare Awards, Nandi Awards, and SIIMA Awards.
+    He is one of the highest-paid actors in India.
+  </p>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+
+  <div class="gallery">
+    <img src="./Mahesh-Babu-1.webp">
+    <img src="./mahesh-babu.jpg">
+    <img src="./OIP (1).jpg">
+    <img src="./OIP.jpg">
+  </div>
+
+</section>
+
+</main>
+
+</body>
+</html>
